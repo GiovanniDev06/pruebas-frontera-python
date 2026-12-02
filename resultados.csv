@@ -1,0 +1,31 @@
+variante,politica,casos_ejecutados,entradas_con_fallo,decision,defecto_en_dominio
+control,interior,6,[],aceptar,False
+control,frontera,6,[],aceptar,False
+a-2,interior,6,[],aceptar,True
+a-2,frontera,6,[9],devolver,True
+a-1,interior,6,[],aceptar,True
+a-1,frontera,6,[9],devolver,True
+a+1,interior,6,[],aceptar,True
+a+1,frontera,6,[10],devolver,True
+a+2,interior,6,[],aceptar,True
+a+2,frontera,6,"[10, 11]",devolver,True
+b-2,interior,6,[],aceptar,True
+b-2,frontera,6,[19],devolver,True
+b-1,interior,6,[],aceptar,True
+b-1,frontera,6,[19],devolver,True
+b+1,interior,6,[],aceptar,True
+b+1,frontera,6,[20],devolver,True
+b+2,interior,6,[],aceptar,True
+b+2,frontera,6,"[20, 21]",devolver,True
+baja,interior,6,"[4, 5]",devolver,True
+baja,frontera,6,[9],devolver,True
+media,interior,6,"[14, 15]",devolver,True
+media,frontera,6,"[10, 11, 19]",devolver,True
+alta,interior,6,"[24, 25]",devolver,True
+alta,frontera,6,"[20, 21]",devolver,True
+local5,interior,6,[5],devolver,True
+local5,frontera,6,[],aceptar,True
+local15,interior,6,[15],devolver,True
+local15,frontera,6,[],aceptar,True
+local25,interior,6,[25],devolver,True
+local25,frontera,6,[],aceptar,True

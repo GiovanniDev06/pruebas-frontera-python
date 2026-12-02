@@ -1,0 +1,15 @@
+name: Verificar experimento
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python experimento.py
+      - run: python -m unittest -v
+      - run: git diff --exit-code -- resultados.csv
+      - run: python exhaustivo.py
+      - run: git diff --exit-code -- frecuencias.csv optimas.csv
